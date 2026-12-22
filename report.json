@@ -1,12 +1,12 @@
 {
- "dashboard": "upkeep-cc",
- "report_type": "Morning",
- "type": "Morning Report",
- "date": "2026-10-15",
- "posted_at": "2026-10-15T07:26:00+07:00",
- "posted_ict": "Oct 15, 2026, 7:26 AM ICT",
- "due_by": "05:00 ICT",
- "late": true,
- "minutes_late": 146,
- "late_reason": "usage ran out overnight"
+  "dashboard": "upkeep-cc",
+  "report_type": "Morning",
+  "type": "Morning Report",
+  "date": "",
+  "posted_at": "",
+  "posted_ict": "",
+  "due_by": "",
+  "late": false,
+  "minutes_late": 0,
+  "late_reason": ""
 }
